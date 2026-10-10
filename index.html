@@ -1628,6 +1628,15 @@ body.qz-open .qz__fab{background:var(--yellow-d);}
 var GA_ADS_ID='AW-16475671325',GA_CONV_LABEL='MgUsCKiYoJAcEJ2Wm7A9';
 var GPLUS_TOKEN='l0LVin9ZBjVVbShz-ggXPNXFwK_UF-WtLgizXpPHYfc',GPLUS_PARTNER_ID=21980,GPLUS_URL='https://crm.g-plus.app/api/actions';
 
+// Мітки реклами — у note ліда, інакше CRM не бачить каналу (лід лише «developer-site»).
+// Тримаємо на сесію: мітки є тільки в адресі першого входу.
+var UTM_NOTE=(function(){
+  var keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'],q=new URLSearchParams(location.search),u=new URLSearchParams();
+  keys.forEach(function(k){var v=q.get(k);if(v)u.set(k,v);});
+  try{if(u.toString())sessionStorage.setItem('ps_utm',u.toString());else u=new URLSearchParams(sessionStorage.getItem('ps_utm')||'');}catch(e){}
+  var s=[...u].map(function(p){return p.join('=');}).join('&');return s?'UTM: '+s:'';
+})();
+
 // Кнопка квіза на мобільному з'являється після першого екрана
 (()=>{const on=()=>document.body.classList.toggle('is-scrolled',scrollY>200);
   addEventListener('scroll',on,{passive:true});on();})();
@@ -1666,7 +1675,7 @@ var GPLUS_TOKEN='l0LVin9ZBjVVbShz-ggXPNXFwK_UF-WtLgizXpPHYfc',GPLUS_PARTNER_ID=2
     if(d.type!=='ps-quiz-lead')return;
     const params=new URLSearchParams({action:'partner-custom-form',token:GPLUS_TOKEN,partner_id:GPLUS_PARTNER_ID,
       name:d.name||'',phone:d.phone||'',lang:'ua',
-      note:'Лендинг умови · квіз\n'+(d.note||''),adv_id:'offers-landing-quiz'});
+      note:'Лендинг умови · квіз\n'+(d.note||'')+(UTM_NOTE?'\n'+UTM_NOTE:''),adv_id:'offers-landing-quiz'});
     fetch(GPLUS_URL,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:params.toString()}).catch(()=>{});
     if(typeof fbq==='function')fbq('track','Lead',{content_name:'Квіз'});
     if(typeof gtag==='function'){gtag('event','conversion',{send_to:GA_ADS_ID+'/'+GA_CONV_LABEL});
@@ -1685,7 +1694,7 @@ window.submitForm=function(e,form){
   e.preventDefault();
   var btn=form.querySelector('[type=submit]');if(btn){btn.disabled=true;btn.textContent='Надсилаємо…';}
   var name=(form.elements.name||{}).value||'',phone=(form.elements.phone||{}).value||'',category=(form.elements.category||{}).value||'',apartment=(form.elements.apartment||{}).value||'';
-  var params=new URLSearchParams({action:'partner-custom-form',token:GPLUS_TOKEN,partner_id:GPLUS_PARTNER_ID,name:name,phone:phone,lang:'ua',note:['Лендинг умови',category,apartment].filter(Boolean).join(' | '),adv_id:'offers-landing'});
+  var params=new URLSearchParams({action:'partner-custom-form',token:GPLUS_TOKEN,partner_id:GPLUS_PARTNER_ID,name:name,phone:phone,lang:'ua',note:['Лендинг умови',category,apartment].filter(Boolean).join(' | ')+(UTM_NOTE?'\n'+UTM_NOTE:''),adv_id:'offers-landing'});
   fetch(GPLUS_URL,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:params.toString()}).catch(function(){});
   if(typeof fbq==='function')fbq('track','Lead',{content_name:'Умови купівлі',form_id:form.id});
   if(typeof gtag==='function')gtag('event','conversion',{send_to:GA_ADS_ID+'/'+GA_CONV_LABEL});
