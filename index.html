@@ -4,15 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Квартира в ЖК «Парк Совіньйон» — знижка, розтермінування або єОселя</title>
-<meta name="description" content="Три способи купити квартиру в ЖК «Парк Совіньйон»: знижка 130 у.о. на м² при повній оплаті, розтермінування без подорожчання до 3 років або єОселя від 3% річних. Малоповерховий комплекс у власному парку біля моря. Будинок №7 зданий, будинок №8 — на стадії будівництва.">
-<link rel="icon" href="favicon/favicon.ico">
+<meta name="description" content="Квартири в ЖК «Парк Совіньйон», Одеса: знижка 100 у.о. на м² при повній оплаті, розтермінування до 3 років без подорожчання або єОселя від 3%.">
+<link rel="icon" href="favicon/favicon.ico" sizes="any">
+<link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Квартира в «Парк Совіньйон» — знижка, розтермінування або єОселя">
 <meta property="og:description" content="Малоповерховий комплекс у власному парку біля моря. Оберіть свої умови: знижка при повній оплаті, розтермінування без подорожчання або державна єОселя.">
 <meta property="og:image" content="https://park-sovinon.ua/eoselya-program/photos/hero-poster.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://park-sovinon.ua/eoselya-program/">
 <link rel="canonical" href="https://park-sovinon.ua/eoselya-program/">
 <meta property="og:locale" content="uk_UA">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"ApartmentComplex","@id":"https://park-sovinon.ua/#complex","name":"ЖК «Парк Совіньйон»","url":"https://park-sovinon.ua/eoselya-program/","image":"https://park-sovinon.ua/eoselya-program/photos/hero-poster.jpg",
+ "address":{"@type":"PostalAddress","streetAddress":"вул. Трамвайна, 31","addressLocality":"Одеса","addressCountry":"UA"},
+ "geo":{"@type":"GeoCoordinates","latitude":46.3434557,"longitude":30.6753101}},
+{"@type":"RealEstateAgent","name":"Відділ продажу ЖК «Парк Совіньйон»","telephone":"+380487887766","image":"https://park-sovinon.ua/eoselya-program/photos/hero-poster.jpg",
+ "address":{"@type":"PostalAddress","streetAddress":"вул. Трамвайна, 31","addressLocality":"Одеса","addressCountry":"UA"},
+ "openingHoursSpecification":[
+  {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"18:00"},
+  {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"17:00"}]}
+]}
+</script>
 
 <link rel="preload" href="fonts/ProbaPro-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ProbaPro-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -274,13 +291,6 @@ button{font:inherit;border:0;background:0;cursor:pointer;color:inherit;}
   display:flex;align-items:center;justify-content:center;flex-shrink:0;}
 .way.-hi .way__ic{background:rgba(247,245,242,.18);color:var(--white);}
 .way__ic svg{width:20px;height:20px;}
-/* Позначка строку акції — жовта пігулка, однакова на першому екрані і в картці */
-.til{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;
-  padding:4px 12px 4px calc(12px + .06em);
-  background:var(--yellow);color:var(--navy);font-size:var(--fs-xs);font-weight:600;
-  letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;vertical-align:baseline;
-  position:relative;top:-1px;}
-.way .til{align-self:flex-start;}
 .way__big{font-size:var(--fs-h2);font-weight:500;line-height:1.02;letter-spacing:var(--tr-display);color:var(--navy);}
 .way.-hi .way__big{color:var(--white);}
 .way__big small{display:block;font-size:.34em;font-weight:500;letter-spacing:var(--tr-head);color:var(--olive);margin-top:10px;}
@@ -718,7 +728,6 @@ body.qz-open .qz__fab{background:var(--yellow-d);}
   .hero__foot{flex-direction:column;align-items:stretch;gap:18px;}
   /* 8,61 — виміряна ширина «ВЛАСНА КВАРТИРА» у кеглях; 10,6vw−4px гарантує один рядок від 320px */
   .hero__h1{font-size:min(calc(10.6vw - 4px), var(--fs-display));}
-  .til{font-size:10px;padding:3px 10px 3px calc(10px + .05em);letter-spacing:.05em;}
   .hero__switch{flex-wrap:nowrap;gap:6px;}
   .hero__switch button{padding:8px 11px;font-size:10px;letter-spacing:.08em;}
   .hero__cta{flex-direction:column;}
@@ -768,8 +777,8 @@ body.qz-open .qz__fab{background:var(--yellow-d);}
 <header class="hdr" data-hdr>
   <div class="hdr__in">
     <a href="#top" class="hdr__logo" aria-label="Парк Совіньйон">
-      <img src="img/logo-white.png" alt="Парк Совіньйон" class="-white" width="1038" height="359">
-      <img src="img/logo.png" alt="" class="-color" aria-hidden="true" width="1038" height="359">
+      <img src="img/logo-white.png" alt="Парк Совіньйон" class="-white" width="480" height="166">
+      <img src="img/logo.png" alt="" class="-color" aria-hidden="true" width="480" height="166">
     </a>
     <nav class="hdr__nav">
       <a href="#complex">Комплекс</a>
@@ -791,12 +800,12 @@ body.qz-open .qz__fab{background:var(--yellow-d);}
       <span class="ln"><span>Власна квартира</span></span>
     </h1>
     <div class="rot" data-rot aria-live="polite">
-      <i class="is-on">зі знижкою<br>130 у.о. на м²</i>
+      <i class="is-on">зі знижкою<br>100 у.о. на м²</i>
       <i>з розтермінуванням<br>до 3 років без подорожчання</i>
       <i>від 3% річних<br>за програмою єОселя</i>
     </div>
     <div class="rot__note" data-rot-note>
-      <i class="is-on">При повній оплаті — максимальна знижка від прайсу <b class="til">лише до 14 жовтня</b></i>
+      <i class="is-on">При повній оплаті — максимальна знижка від прайсу забудовника</i>
       <i>Без відсотків і комісій. Перший внесок від 20%, сума не змінюється до останнього платежу</i>
       <i>Державна програма: 3% або 7% річних залежно від категорії, строк до 20 років</i>
     </div>
@@ -988,8 +997,7 @@ body.qz-open .qz__fab{background:var(--yellow-d);}
     <div class="ways" data-in-kids>
       <article class="way -hi">
         <div class="way__top"><span class="way__no">Пропозиція 1</span><span class="way__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/><circle cx="16" cy="13" r="1.4"/></svg></span></div>
-        <div class="way__big">130 у.о.<small>знижка на кожному м² при повній оплаті</small></div>
-        <span class="til">лише до 14 жовтня</span>
+        <div class="way__big">100 у.о.<small>знижка на кожному м² при повній оплаті</small></div>
         <ul>
           <li>Вартість фіксується в договорі — далі не змінюється</li>
           <li>Знижка рахується від прайсу забудовника на день угоди</li>
@@ -1030,27 +1038,27 @@ body.qz-open .qz__fab{background:var(--yellow-d);}
             <div class="lad__t"><b>Зданий будинок</b><span>Мінімальний внесок 30% · розтермінування до 2 років</span></div>
             <div class="lad__rows">
               <div class="lad__hd"><span>Перший внесок</span><i></i><b>Знижка</b></div>
-              <div><span>30%</span><i class="lad__bar" style="--a:30%"></i><b>−60 у.о.</b></div>
-              <div><span>50%</span><i class="lad__bar" style="--a:50%"></i><b>−80 у.о.</b></div>
-              <div><span>70%</span><i class="lad__bar" style="--a:70%"></i><b>−100 у.о.</b></div>
-              <div class="-max"><span>Оплата 100%</span><i class="lad__bar" style="--a:100%"></i><b>−130 у.о.</b></div>
+              <div><span>30%</span><i class="lad__bar" style="--a:30%"></i><b>−30 у.о.</b></div>
+              <div><span>50%</span><i class="lad__bar" style="--a:50%"></i><b>−50 у.о.</b></div>
+              <div><span>70%</span><i class="lad__bar" style="--a:70%"></i><b>−70 у.о.</b></div>
+              <div class="-max"><span>Оплата 100%</span><i class="lad__bar" style="--a:100%"></i><b>−100 у.о.</b></div>
             </div>
           </div>
           <div class="lad__col" data-h="8" hidden>
             <div class="lad__t"><b>Будинок на стадії будівництва</b><span>Мінімальний внесок 20% · розтермінування до 3 років</span></div>
             <div class="lad__rows -two">
               <div class="lad__hd"><span>Перший внесок</span><i></i><b>2 роки</b><b>3 роки</b></div>
-              <div><span>20%</span><i class="lad__bar" style="--a:20%"></i><b>−80 у.о.</b><b>−60 у.о.</b></div>
-              <div><span>50%</span><i class="lad__bar" style="--a:50%"></i><b>−100 у.о.</b><b>−80 у.о.</b></div>
-              <div><span>70%</span><i class="lad__bar" style="--a:70%"></i><b>−120 у.о.</b><b>−100 у.о.</b></div>
-              <div class="-max"><span>Оплата 100%</span><i class="lad__bar" style="--a:100%"></i><b class="-span">−130 у.о.</b></div>
+              <div><span>20%</span><i class="lad__bar" style="--a:20%"></i><b>−50 у.о.</b><b>−30 у.о.</b></div>
+              <div><span>50%</span><i class="lad__bar" style="--a:50%"></i><b>−70 у.о.</b><b>−50 у.о.</b></div>
+              <div><span>70%</span><i class="lad__bar" style="--a:70%"></i><b>−90 у.о.</b><b>−70 у.о.</b></div>
+              <div class="-max"><span>Оплата 100%</span><i class="lad__bar" style="--a:100%"></i><b class="-span">−100 у.о.</b></div>
             </div>
           </div>
         </div>
         <aside class="ladder__aside">
           <p>Розмір знижки залежить від будинку, розміру внеску і строку розтермінування. Коротший строк дає більшу знижку.</p>
           <a href="#calc" class="btn -line">Порахувати мою квартиру <span class="arr"></span></a>
-          <p class="ladder__fine">Знижка 130 у.о. на м² при повній оплаті діє лише до 14 жовтня. Решту умов уточнюйте у менеджера.</p>
+          <p class="ladder__fine">Актуальність умов уточнюйте у менеджера.</p>
         </aside>
       </div>
     </div>
@@ -1246,7 +1254,7 @@ body.qz-open .qz__fab{background:var(--yellow-d);}
       </details>
       <details name="faq">
         <summary>Яка максимальна знижка і за яких умов?<i></i></summary>
-        <p class="faq__a">Максимальна знижка — 130 у.о. на м² діє при повній оплаті вартості квартири. Якщо берете розтермінування, знижка теж є, але менша: чим більший перший внесок, тим вона більша. Точний розмір для конкретної квартири порахує наш менеджер.</p>
+        <p class="faq__a">Максимальна знижка — 100 у.о. на м² діє при повній оплаті вартості квартири. Якщо берете розтермінування, знижка теж є, але менша: чим більший перший внесок, тим вона більша. Точний розмір для конкретної квартири порахує наш менеджер.</p>
       </details>
       <details name="faq">
         <summary>Яка переплата при розтермінуванні?<i></i></summary>
@@ -1277,8 +1285,9 @@ body.qz-open .qz__fab{background:var(--yellow-d);}
         <div class="h3">Безкоштовна консультація</div>
         <div class="form__sub">Зв'яжемось протягом 15 хвилин</div>
         <form id="contact-form" onsubmit="submitForm(event, this)">
-          <label><span>Ім'я</span><input type="text" name="name" placeholder="Як до вас звертатись" required autocomplete="name"></label>
+          <label><span>Ім'я</span><input type="text" name="name" placeholder="Як до вас звертатись" required maxlength="60" autocomplete="name"></label>
           <label><span>Телефон</span><input type="tel" name="phone" placeholder="+380XXXXXXXXX" maxlength="13" pattern="^\+380\d{9}$" required autocomplete="tel" oninput="formatPhone(this)"></label>
+          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
           <button type="submit" class="btn -yellow -full">Отримати консультацію <span class="arr"></span></button>
           <p class="form__note">Нічого не підписуєте. Консультація безкоштовна.</p>
         </form>
@@ -1317,7 +1326,7 @@ body.qz-open .qz__fab{background:var(--yellow-d);}
       <div class="foot__r">
         <a href="tel:+380487887766" onclick="trackPhone('footer')">+380 (48) 788-77-66</a>
         <span>вул. Трамвайна, 31, Таїрове · Одеса</span>
-        <span>Пн–Пт 9:00–19:00 · Сб–Нд 10:00–17:00</span>
+        <span>Пн–Пт 10:00–18:00 · Сб 10:00–17:00 · Нд — вихідний</span>
       </div>
     </div>
     <div class="foot__bot">
@@ -1466,10 +1475,10 @@ body.qz-open .qz__fab{background:var(--yellow-d);}
   const COMM=0.01;                           // разова комісія банку за надання кредиту
   const ITERMS ={7:[1,2],8:[1,2,3]};         // доступні строки розтермінування, років
   // Знижка з прайсу, у.о. за м². Сходинки за розміром першого внеску.
-  const disc=(h,d,y)=>{ if(d>=100)return 130;
-    if(h===7)  return d>=70?100:d>=50?80:d>=30?60:0;
-    if(y>=3)   return d>=70?100:d>=50?80:d>=20?60:0;
-    return       d>=70?120:d>=50?100:d>=20?80:0; };
+  const disc=(h,d,y)=>{ if(d>=100)return 100;
+    if(h===7)  return d>=70?70:d>=50?50:d>=30?30:0;
+    if(y>=3)   return d>=70?70:d>=50?50:d>=20?30:0;
+    return       d>=70?90:d>=50?70:d>=20?50:0; };
 
   const fmt=n=>Math.round(n).toLocaleString('uk-UA').replace(/ /g,' ');
   const m2=n=>n.toFixed(1).replace('.',',');
@@ -1669,14 +1678,14 @@ var UTM_NOTE=(function(){
 
   // Квіз не має власного токена CRM (свідомо) — заявку відправляємо звідси
   addEventListener('message',e=>{
-    if(e.origin!=='https://parksauvignon.github.io')return;
+    if(e.origin!=='https://parksauvignon.github.io'||e.source!==frame.contentWindow)return;
     const d=e.data;if(!d)return;
     if(d.type==='ps-quiz-height'&&+d.h>0){lastH=+d.h;fit(lastH);return;}
     if(d.type!=='ps-quiz-lead')return;
     const params=new URLSearchParams({action:'partner-custom-form',token:GPLUS_TOKEN,partner_id:GPLUS_PARTNER_ID,
       name:d.name||'',phone:d.phone||'',lang:'ua',
       note:'Лендинг умови · квіз\n'+(d.note||'')+(UTM_NOTE?'\n'+UTM_NOTE:''),adv_id:'offers-landing-quiz'});
-    fetch(GPLUS_URL,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:params.toString()}).catch(()=>{});
+    fetch(GPLUS_URL,{method:'POST',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:params.toString()}).catch(()=>{});
     if(typeof fbq==='function')fbq('track','Lead',{content_name:'Квіз'});
     if(typeof gtag==='function'){gtag('event','conversion',{send_to:GA_ADS_ID+'/'+GA_CONV_LABEL});
       gtag('event','form_submit',{form_id:'quiz'});}
@@ -1692,10 +1701,11 @@ window.trackPhone=function(place){if(typeof gtag==='function')gtag('event','phon
 
 window.submitForm=function(e,form){
   e.preventDefault();
+  if(form.elements.website&&form.elements.website.value)return;   // поле-пастка: заповнюють лише боти
   var btn=form.querySelector('[type=submit]');if(btn){btn.disabled=true;btn.textContent='Надсилаємо…';}
-  var name=(form.elements.name||{}).value||'',phone=(form.elements.phone||{}).value||'',category=(form.elements.category||{}).value||'',apartment=(form.elements.apartment||{}).value||'';
+  var name=((form.elements.name||{}).value||'').replace(/[<>]/g,'').trim(),phone=(form.elements.phone||{}).value||'',category=(form.elements.category||{}).value||'',apartment=(form.elements.apartment||{}).value||'';
   var params=new URLSearchParams({action:'partner-custom-form',token:GPLUS_TOKEN,partner_id:GPLUS_PARTNER_ID,name:name,phone:phone,lang:'ua',note:['Лендинг умови',category,apartment].filter(Boolean).join(' | ')+(UTM_NOTE?'\n'+UTM_NOTE:''),adv_id:'offers-landing'});
-  fetch(GPLUS_URL,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:params.toString()}).catch(function(){});
+  fetch(GPLUS_URL,{method:'POST',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:params.toString()}).catch(function(){});
   if(typeof fbq==='function')fbq('track','Lead',{content_name:'Умови купівлі',form_id:form.id});
   if(typeof gtag==='function')gtag('event','conversion',{send_to:GA_ADS_ID+'/'+GA_CONV_LABEL});
   if(typeof gtag==='function')gtag('event','form_submit',{form_id:form.id||'redesign',category:category});
